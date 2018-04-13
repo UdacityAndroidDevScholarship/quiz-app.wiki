@@ -36,7 +36,7 @@ Scholars will be able to keep a track of unattempted quizzes with a toggle butto
 #### 2) Create Quiz Screen
 
 - Only moderators will have access to create a quiz from the app.
-- You can find schema (here)[boilerplate]
+- You can find schema [here](https://github.com/UdacityAndroidDevScholarship/quiz-app/wiki/Create-Quiz).
 
 ### *Course Notes / External resources* -
 
