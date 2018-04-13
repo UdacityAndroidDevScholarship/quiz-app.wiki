@@ -1,4 +1,4 @@
-# QUIZ/SHOWCASE APP
+# QUIZ APP
 
 Hello,
 
