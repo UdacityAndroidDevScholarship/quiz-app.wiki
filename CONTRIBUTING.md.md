@@ -25,14 +25,14 @@ Only valid contributions will be given proper attribution which are in line with
 To get started, please abide by the following steps:
 
 1. First check out the [issues](https://github.com/UdacityAndroidDevScholarship/quiz-app/issues) board. You can join the conversation if the topic you want to discuss is already open, otherwise create a new issue. You can create a new issue according to issue template.
-2. Contribution attribution will be on first come first serve basis. 
+2. After discussion with the mods, a maximum of 10 people can work on the same issue. Contribution attribution will be on first come first serve basis provided the PR follows all the guidelines. 
 3. You can [fork](https://help.github.com/articles/fork-a-repo/) the repo and use the **development branch** of the repository. Please ensure you create a branch from **development branch** only. This is where the latest and approved changes reside.
 4. [Create a branch](https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches) on your local repo specific to the issue or feature you are working on. [Push](https://help.github.com/articles/pushing-to-a-remote/) your work on that branch.
 5. **Branch naming convention**: `bugfix-xxxxx`, `feature-xxxxx`, `enhance-xxxxx`, `refactor-xxxxx` or `misc-xxxxx`.
-`xxxxx`: 1-2 word description of the bug or feature or issue_id (separated by underscore “_”. Ex. feature-login_screen, refactor-notification_module etc.)
+`xxxxx`: 1-2 word description of the bug or feature or issue_id (separated by underscore “_”. E.g. feature-login_screen, refactor-notification_module etc.)
 6. Please ensure your pull request is mergeable, take pull from original repo and resolve all conflicts locally before creating a PR.
 7. After all is done on your end, you can submit a pull request from your branch to Quiz App's **development** branch. The PR will be reviewed and feedback will be given accordingly.
 
->**Note**: Only the PRs that follow our guidelines will be entertained, so make sure you read the guidelines before raising a PR. PRs are on first come first serve basis.
+Note: Only the PRs that follow our guidelines will be entertained, so make sure you read the guidelines before raising a PR. PRs are on first come first serve basis.
  
 For complaints, queries and help, please contact us on slack at channel `#cp_quiz_app`.
