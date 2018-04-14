@@ -8,7 +8,8 @@ Our code style guidelines is based on the official [AOSP Java Code Style for Con
 Use 4 spaces per indentation level and no tabs.
 
 ### Comments
-Use in-line commenting to help the next developer who might be editing your code, even if it seems obvious now. Inline comments should appear on the line above the code your are commenting. Comment XML View elements using <!-- Comment -->.
+Use in-line commenting to help the next developer who might be editing your code, even if it seems obvious now. Inline comments should appear on the line above the code your are commenting. Comment XML View elements using 
+```<!-- Comment -->```.
 Use block style comments for classes and functions. Every class, method and constant should have a javadoc style comment. Wherever the code is complex, explain using multi line comments.
 
 ### File naming
