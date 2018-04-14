@@ -19,7 +19,7 @@ Tickets which are not slated for the upcoming release can be found here. These a
 Think of the Backlog as a memory dump of things that may need to be done in the future.
 
 ### Planned
-These are all the tickets which need to be completed before the project is considered complete.
+These are all the tickets/tasks that has been reviewed and is ready to be taken up.
 All the issues/PR created will automatically come to this column.(Automation enabled)
 
 ### In Progress
