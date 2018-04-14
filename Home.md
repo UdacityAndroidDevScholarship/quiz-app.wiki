@@ -16,6 +16,33 @@ Thank you for showing interest in the project. Let's work together and make it b
 
 ## Application Requirements 
 
+### *Basic authentication & Details* - 
+
+#### 1) Splash Screen
+
+#### 2) Login Screen
+
+- We intend to keep only google login as an authentication for users as of now.
+
+#### 3) Edit Profile Screen
+
+This will be a one time screen after the user authenticates. This screen will also be used for edit profile option on the profile page. The fields will include:
+- Name
+- Photo (select your avatar)
+- Slack Handle
+- Select your track spinner
+- Email (Not editable, only Text view)
+- Submit/Next Button
+
+#### 4) Dashboard (My Profile) Screen
+
+This is the profile page where users can edit their profile details anytime.
+- Name
+- Photo/Avatar
+- Slack Handle
+- Track
+- Email (Not editable, only Text view)
+
 ### *Manage quizzes* - 
 
 #### 1) Home Screen
@@ -28,21 +55,23 @@ There will be a list of all the quizzes and each quiz item will contain the foll
 - Help for any query (contact moderator)
 - Quiz Rating
 
-Scholars will be able to keep a track of unattempted quizzes with a toggle button. We will also incorporate Notification and Reminder features based on the quiz deadlines. Features will include:
-
-- Message to the quiz creator for any help
-- Notified whenever new a quiz arrived
-
 #### 2) Create Quiz Screen
 
 - Only moderators will have access to create a quiz from the app.
 - You can find schema [here](https://github.com/UdacityAndroidDevScholarship/quiz-app/wiki/Create-Quiz).
 
+#### 3) Notification Panel
+
+Scholars will be able to keep a track of unattempted quizzes with a toggle button. We will also incorporate Notification and Reminder features based on the quiz deadlines. Features will include:
+
+- Message to the quiz creator for any help
+- Notified whenever new a quiz arrived
+
 ### *Course Notes / External resources* -
 
-There will be a search functionality in the app for finding relevant resources. Resources/blogs will be categorized based on the number upvotes received in the app if no upvotes then alphabetically.
+#### 1) Resources Screen
 
-### Resources for the project:
+- Resources/blogs will be categorized based on the number upvotes received in the app if no upvotes then alphabetically.
+- There will be a search functionality in the app for finding relevant resources.
 
-Please have a look at the video for better understanding- https://drive.google.com/open?id=12FhKx3EB8OlvBvJCMNoIS8qMhMk35vqH
-
+All Assets for the project can be found [here](https://drive.google.com/drive/folders/1YbbaQ-znwTcGTCXSijD1yReX6zCZzaVb?usp=sharing)
