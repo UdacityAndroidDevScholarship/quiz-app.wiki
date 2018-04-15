@@ -5,7 +5,7 @@ Thank you for showing interest in contributing to **Quiz App**. We appreciate yo
 When contributing to this repository, please first discuss the change you wish to make via [issue](https://github.com/UdacityAndroidDevScholarship/quiz-app/issues), email, or [Slack](https://anddevindiascholars.slack.com) with the Mods/Co-Mods of this repository before making a change. You can find the details of all moderators in [README.md](https://github.com/UdacityAndroidDevScholarship/quiz-app/blob/master/README.md).
 
 Please note we have a code of conduct, follow it in all your interactions.
-Only valid contributions will be given proper attribution which is in line with the contribution guidelines listed below
+Only valid contributions will be given proper attribution which are in line with the contribution guidelines listed below
 
 # Code of Conduct
 
