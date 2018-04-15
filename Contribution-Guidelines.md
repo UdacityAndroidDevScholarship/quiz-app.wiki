@@ -25,7 +25,7 @@ Only valid contributions will be given proper attribution which are in line with
 To get started, please abide by the following steps:
 
 1. First check out the [issues](https://github.com/UdacityAndroidDevScholarship/quiz-app/issues) board. You can join the conversation if the topic you want to discuss is already open, otherwise create a new issue. You can create a new issue according to issue template.
-2. After discussion with the mods, a maximum of 10 people can work on the same issue. Contribution attribution will be on first come first serve basis provided the PR follows all the guidelines. 
+2. After creating the issue, please drop a comment on the issue about you willing to work on the same & start working on it. The best and the most efficient PR will be merged to the project after the deadline provided the PR follows all the guidelines. 
 3. You can [fork](https://help.github.com/articles/fork-a-repo/) the repo and use the **development branch** of the repository. Please ensure you create a branch from **development branch** only. This is where the latest and approved changes reside.
 4. [Create a branch](https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches) on your local repo specific to the issue or feature you are working on. [Push](https://help.github.com/articles/pushing-to-a-remote/) your work on that branch.
 5. **Branch naming convention**: `bugfix-xxxxx`, `feature-xxxxx`, `enhance-xxxxx`, `refactor-xxxxx` or `misc-xxxxx`.
