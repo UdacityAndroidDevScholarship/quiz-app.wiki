@@ -1,6 +1,6 @@
 # Code Style Guidelines for Quiz-app
 
-Our code style guidelines is based on the official [AOSP Java Code Style for Contributors]( https://source.android.com/setup/contribute/code-style).
+Our code style guidelines are based on the official [AOSP Java Code Style for Contributors]( https://source.android.com/setup/contribute/code-style).
 
 ## Important guidelines
 
@@ -8,9 +8,9 @@ Our code style guidelines is based on the official [AOSP Java Code Style for Con
 Use 4 spaces per indentation level and no tabs.
 
 ### Comments
-Use in-line commenting to help the next developer who might be editing your code, even if it seems obvious now. Inline comments should appear on the line above the code your are commenting. Comment XML View elements using 
+Use in-line commenting to help the next developer who might be editing your code, even if it seems obvious now. Inline comments should appear on the line above the code you are commenting. Comment XML View elements using 
 ```<!-- Comment -->```.
-Use block style comments for classes and functions. Every class, method and constant should have a javadoc style comment. Wherever the code is complex, explain using multi line comments.
+Use block style comments for classes and functions. Every class, method and constant should have a javadoc style comment. Wherever the code is complex, explain using multi-line comments.
 
 ### File naming
 
@@ -63,7 +63,7 @@ Naming conventions for selector states:
 
 #### Layout files
 
-Layout files should match the name of the Android components that they are intended for but moving the top level component name to the beginning. For example, if we are creating a layout for the `SignInActivity`, the name of the layout file should be `activity_sign_in.xml`.
+Layout files should match the name of the Android components that they are intended for but move the top level component name to the beginning. For example, if we are creating a layout for the `SignInActivity`, the name of the layout file should be `activity_sign_in.xml`.
 
 #### Id names
 Layout resource ids should use the following naming convention where possible:
@@ -115,14 +115,3 @@ class MyClass {
     }
 }
 ```
-## For In-Depth Readers:
-
-### Project Guidelines
-
-Refer to this [source](https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md).
-Includes : File naming, parameter ordering in methods, class member ordering, etc.
-
-### For XML files
-
-Refer to this [source](https://jeroenmols.com/blog/2016/03/07/resourcenaming/).
-
