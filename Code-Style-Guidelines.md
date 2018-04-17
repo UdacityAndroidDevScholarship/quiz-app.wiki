@@ -12,6 +12,9 @@ Use in-line commenting to help the next developer who might be editing your code
 ```<!-- Comment -->```.
 Use block style comments for classes and functions. Every class, method and constant should have a javadoc style comment. Wherever the code is complex, explain using multi-line comments.
 
+## Resources
+All the resources like strings, dimensions, colors should be taken from their respective files. For eg, if a color is not present, add it to the colors.xml file and then use it.
+
 ### File naming
 
 #### Class files
