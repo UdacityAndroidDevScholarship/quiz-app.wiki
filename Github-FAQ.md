@@ -26,3 +26,5 @@
 
     git push origin BRANCH-NAME #for pushing a branch
     git push --all     #for pushing all branches
+
+    You may need to use the -f the first time after you've rebased.
