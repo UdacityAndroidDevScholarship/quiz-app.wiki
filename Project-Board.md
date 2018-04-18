@@ -14,7 +14,7 @@ Project board will have 5 columns. The columns are as follows:
 5. Done
 
 ### To do
-Tickets which are not slated for the upcoming release can be found here. These are sometimes large overarching features which will need to be broken down into smaller tickets or they can be already broken down.Tickets will be moved from the "To do" to the "Planned" column by the mod/co-mod.
+Tickets which are not slated for the upcoming release can be found here. These are sometimes large overarching features which will need to be broken down into smaller tickets or they can be already broken down.Tickets will be moved from the "To do" to the "Planned" column by the mods/co-mods.
 
 Think of the Backlog as a memory dump of things that may need to be done in the future.
 
@@ -25,6 +25,9 @@ All the issues/PR created will automatically come to this column.(Automation ena
 ### In Progress
 These are tickets which are currently in progress. If you are working on a ticket it must be in this column.
 Re opened issues/PR will also come here.(Automation enabled)
+
+### Review
+These are tickets which are currently in review by mods/co-mods.If mod/co-mod is working on reviewing the ticket, then they should be moving the ticket to this column.
 
 ### Done
 All closed issues/merged PR, closed unmerged PR's will come to this phase automatically.(Automation enabled)
