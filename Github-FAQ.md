@@ -1,4 +1,5 @@
 ## Remove tracked .idea files
+Below commands will add .idea to .gitignore file and remove all files in .idea from index if already staged. Then commit and push to the current working branch.
 
     echo '.idea' >> .gitignore
     git rm -r --cached .idea
