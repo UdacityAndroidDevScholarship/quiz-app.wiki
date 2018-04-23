@@ -22,26 +22,25 @@ Thank you for showing interest in the project. Let's work together and make it b
 
 #### 2) Login Screen
 
-- We intend to keep only google login as an authentication for users as of now.
+We intend to keep only Google login for authenticating users as of now.
 
-#### 3) Edit Profile Screen
+#### 3) Get Details Screen
 
-This will be a one time screen after the user authenticates. This screen will also be used for edit profile option on the profile page. The fields will include:
+  One time screen after the user authenticates. This screen will take user details. The fields will include:
 - Name
-- Photo (select your avatar)
+- Photo/Select Avatar
 - Slack Handle
-- Select your track spinner
-- Email (Not editable, only Text view)
-- Submit/Next Button
+- Select your track
+- Email
 
-#### 4) Dashboard (My Profile) Screen
+#### 4) My Profile Screen
 
-This is the profile page where users can edit their profile details anytime.
+ This is the profile page for the user. The fields will include:
 - Name
-- Photo/Avatar
+- Photo
 - Slack Handle
 - Track
-- Email (Not editable, only Text view)
+- Email
 
 ### *Manage quizzes* - 
 
@@ -60,12 +59,21 @@ There will be a list of all the quizzes and each quiz item will contain the foll
 - Only moderators will have access to create a quiz from the app.
 - You can find schema [here](https://github.com/UdacityAndroidDevScholarship/quiz-app/wiki/Create-Quiz).
 
+
 #### 3) Notification Panel
 
 Scholars will be able to keep a track of unattempted quizzes with a toggle button. We will also incorporate Notification and Reminder features based on the quiz deadlines. Features will include:
 
 - Message to the quiz creator for any help
 - Notified whenever new a quiz arrived
+
+
+#### 4) Scoreboard Screen
+
+  This is the scoreboard page where users can track their progress.
+- Overall Score.
+- Number of quizzes attempted.
+- Attempted Quizzes history & score.
 
 ### *Course Notes / External resources* -
 
