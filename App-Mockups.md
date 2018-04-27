@@ -1,5 +1,5 @@
 # Splash Screen
-<img src="https://drive.google.com/uc?export=download&id=1sPQTcrPG_34JwGMRpt40xCaC78rKVXBe" width="360" height="640">   <img src="https://drive.google.com/uc?export=download&id=1FTHxWbfM8PSuI_B1Hpjd8-KhuCAdPKgQ" width="360" height="640">  
+<img src="https://drive.google.com/uc?export=download&id=1sPQTcrPG_34JwGMRpt40xCaC78rKVXBe" width="360" height="640"><img src="https://drive.google.com/uc?export=download&id=1FTHxWbfM8PSuI_B1Hpjd8-KhuCAdPKgQ" width="360" height="640">  
 
 # Log-in Screen
 <img src="https://drive.google.com/uc?export=download&id=1jJnPzoQiGoMWj4ekLshf7HhjGIL4BiZ8" width="360" height="640">
