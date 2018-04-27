@@ -1,5 +1,6 @@
 # Splash Screen
-<img src="https://drive.google.com/uc?export=download&id=1sPQTcrPG_34JwGMRpt40xCaC78rKVXBe" width="360" height="640"><img src="https://drive.google.com/uc?export=download&id=1FTHxWbfM8PSuI_B1Hpjd8-KhuCAdPKgQ" width="360" height="640">  
+<img src="https://drive.google.com/uc?export=download&id=1sPQTcrPG_34JwGMRpt40xCaC78rKVXBe" width="360" height="640">
+<!--img src="https://drive.google.com/uc?export=download&id=1FTHxWbfM8PSuI_B1Hpjd8-KhuCAdPKgQ" width="360" height="640"-->  
 
 # Log-in Screen
 <img src="https://drive.google.com/uc?export=download&id=1jJnPzoQiGoMWj4ekLshf7HhjGIL4BiZ8" width="360" height="640">
@@ -8,15 +9,15 @@
 <img src="https://drive.google.com/uc?export=download&id=1Yvr4IGiS_EzYe_uexOZkah7DuVVVYbbq" width="360" height="640">
 
 # Home Screen
-<img src="https://drive.google.com/uc?export=download&id=1FvlFEhmb9LuGEj1574NJ9wfZOCGPXYHh" width="360" height="640">   <img src="https://drive.google.com/uc?export=download&id=18Tx2IYf265XvqtGTmxRyHV9BCZpK9OZE" width="360" height="640">
+<img src="https://drive.google.com/uc?export=download&id=1FvlFEhmb9LuGEj1574NJ9wfZOCGPXYHh" width="360" height="640">   <!--img src="https://drive.google.com/uc?export=download&id=18Tx2IYf265XvqtGTmxRyHV9BCZpK9OZE" width="360" height="640"-->
 
 # Navigation Drawer
 <img src="https://drive.google.com/uc?export=download&id=1X949mhC_OhhEJYSZ_erpAFQtJpujO3YQ" width="360" height="640">
 
 # Notifications Activity
-<img src="https://drive.google.com/uc?export=download&id=1yiVbE0o7VAUcPqWIOGu4I3vfhdiBewK7" width="360" height="640">   <img src="https://drive.google.com/uc?export=download&id=1u-niKTVwKBcREF6tls6he2zb-PhaV4jS" width="360" height="640"><br/>
-<img src="https://drive.google.com/uc?export=download&id=1ER9JMCo5WwsQoAMHuVXxPHiKSp__9eTW" width="360" height="640">   <img src="https://drive.google.com/uc?export=download&id=1YwyFUah3gyEXwSaJshQLU7CRB84Q4BzR" width="360" height="640"><br/>
-<img src="https://drive.google.com/uc?export=download&id=1iWQ4b9mQ__y7pn__ZY2wjTeZPli7Xhg8" width="360" height="640">   <img src="https://drive.google.com/uc?export=download&id=1_XSDxBJXXkfKFEgW3CUJUNKdpanqzBN_" width="360" height="640"><br/>
+<img src="https://drive.google.com/uc?export=download&id=1yiVbE0o7VAUcPqWIOGu4I3vfhdiBewK7" width="360" height="640">   <!--img src="https://drive.google.com/uc?export=download&id=1u-niKTVwKBcREF6tls6he2zb-PhaV4jS" width="360" height="640"><br/-->
+<img src="https://drive.google.com/uc?export=download&id=1ER9JMCo5WwsQoAMHuVXxPHiKSp__9eTW" width="360" height="640">   <!--img src="https://drive.google.com/uc?export=download&id=1YwyFUah3gyEXwSaJshQLU7CRB84Q4BzR" width="360" height="640"><br/-->
+<img src="https://drive.google.com/uc?export=download&id=1iWQ4b9mQ__y7pn__ZY2wjTeZPli7Xhg8" width="360" height="640">   <!--img src="https://drive.google.com/uc?export=download&id=1_XSDxBJXXkfKFEgW3CUJUNKdpanqzBN_" width="360" height="640"><br/-->
 
 # Notification Detail Activity
 <img src="https://drive.google.com/uc?export=download&id=1H9_Q0ntGJC1o-5zoHuXXasLDDOv5-x2k" width="360" height="640">
