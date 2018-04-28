@@ -18,13 +18,16 @@ This is the activity where we're getting important details of the user. The UI m
 # Home Screen
 <img src="https://drive.google.com/uc?export=download&id=19lqrIauvl5Snc-nqX-zXQkrEcx6gNblf" width="360" height="640"><img src="https://drive.google.com/uc?export=download&id=1A5b6It50MDuGhbKPyxYQ7-IMmv2qVGQH">
 
+# Home Screen List Filter(Drop Down)
+<img src="https://drive.google.com/uc?export=download&id=19IdSlHxbKdRHu4Eathnc46Yx7Pu-Pq6i" width="360" height="640">
+
 # Navigation Drawer
 <img src="https://drive.google.com/uc?export=download&id=1X949mhC_OhhEJYSZ_erpAFQtJpujO3YQ" width="360" height="640">
 
 # Notifications Activity
-<img src="https://drive.google.com/uc?export=download&id=1yiVbE0o7VAUcPqWIOGu4I3vfhdiBewK7" width="360" height="640">   <!--img src="https://drive.google.com/uc?export=download&id=1u-niKTVwKBcREF6tls6he2zb-PhaV4jS" width="360" height="640"><br/-->
-<img src="https://drive.google.com/uc?export=download&id=1ER9JMCo5WwsQoAMHuVXxPHiKSp__9eTW" width="360" height="640">   <!--img src="https://drive.google.com/uc?export=download&id=1YwyFUah3gyEXwSaJshQLU7CRB84Q4BzR" width="360" height="640"><br/-->
-<img src="https://drive.google.com/uc?export=download&id=1iWQ4b9mQ__y7pn__ZY2wjTeZPli7Xhg8" width="360" height="640">   <!--img src="https://drive.google.com/uc?export=download&id=1_XSDxBJXXkfKFEgW3CUJUNKdpanqzBN_" width="360" height="640"><br/-->
+<img src="https://drive.google.com/uc?export=download&id=1TD58kBHT6Gnr3uxaRjWLIyuRkuit3BFL" width="360" height="640">   <!--img src="https://drive.google.com/uc?export=download&id=1u-niKTVwKBcREF6tls6he2zb-PhaV4jS" width="360" height="640"><br/-->
+<img src="https://drive.google.com/uc?export=download&id=1bGKHnTN4-dpmAOoa-ogL9AeCagvvzjU2" width="360" height="640">   <!--img src="https://drive.google.com/uc?export=download&id=1YwyFUah3gyEXwSaJshQLU7CRB84Q4BzR" width="360" height="640"><br/-->
+<img src="https://drive.google.com/uc?export=download&id=1gUbM4xlqUS6df5AJc1bOKkxRDFWWV9Zr" width="360" height="640">   <!--img src="https://drive.google.com/uc?export=download&id=1_XSDxBJXXkfKFEgW3CUJUNKdpanqzBN_" width="360" height="640"><br/-->
 
 # Notification Detail Activity
 <img src="https://drive.google.com/uc?export=download&id=1H9_Q0ntGJC1o-5zoHuXXasLDDOv5-x2k" width="360" height="640">
