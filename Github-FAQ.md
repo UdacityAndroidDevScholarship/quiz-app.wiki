@@ -37,9 +37,3 @@ Below commands will add .idea to .gitignore file and remove all files in .idea f
     git push --all     #for pushing all branches
 
     You may need to use the -f the first time after you've rebased.
-
-### 5. Pull Request - review and merge
-
-Pull Requests (or PRs) will be reviewed after the deadline of a particular issue. The best of available PRs is merged and we will try our best to mention why this PR got chosen? We also provide feedback for individual PRs. Small mishaps are okay. No code changes after the deadline will be entertained, unless specified otherwise. If none of the PRs meet the standard, we might extend the deadline. The feedback is for informational purpose only. You can work on the feedback, but that will not be taken into consideration, as that will be after the deadline.
-
-In cases where 2 or more PRs are exactly or almost similar, the PR which was raised earlier will be accepted. In case of any conflicts decision taken by moderators will be final. All the contributors are requested to take the feedback constructively.
