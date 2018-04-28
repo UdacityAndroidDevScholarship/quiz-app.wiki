@@ -16,7 +16,7 @@ The Login Screen must contain a Google Sign in Button, Logo & a title.
 This is the activity where we're getting important details of the user. The UI must contains 2 EditTexts - one for **Full Name** and one for **Slack Handle**, 1 TextView for displaying **e-mail**, 1 spinner for choosing **scholarship track** and one **choose** image icon.
 
 # Home Screen
-<img src="https://drive.google.com/uc?export=download&id=1FvlFEhmb9LuGEj1574NJ9wfZOCGPXYHh" width="360" height="640">   <!--img src="https://drive.google.com/uc?export=download&id=18Tx2IYf265XvqtGTmxRyHV9BCZpK9OZE" width="360" height="640"-->
+<img src="https://drive.google.com/uc?export=download&id=1FvlFEhmb9LuGEj1574NJ9wfZOCGPXYHh" width="360" height="640"><img src="https://drive.google.com/uc?export=download&id=1A5b6It50MDuGhbKPyxYQ7-IMmv2qVGQH">
 
 # Navigation Drawer
 <img src="https://drive.google.com/uc?export=download&id=1X949mhC_OhhEJYSZ_erpAFQtJpujO3YQ" width="360" height="640">
