@@ -33,6 +33,12 @@ To get started, please abide by the following steps:
 6. Please ensure your pull request is mergeable, take a pull from the original repo and resolve all conflicts locally before creating a PR.
 7. After all, is done on your end, you can submit a pull request from your branch to Quiz App's **development** branch. The PR will be reviewed and feedback will be given accordingly.
 
+# Pull Request - review and merge
+
+Pull Requests (or PRs) will be reviewed after the deadline of a particular issue. The best of available PRs is merged and we will try our best to mention why this PR got chosen? We also provide feedback for individual PRs. Small mishaps are okay. No code changes after the deadline will be entertained, unless specified otherwise. If none of the PRs meet the standard, we might extend the deadline. The feedback is for informational purpose only. You can work on the feedback, but that will not be taken into consideration, as that will be after the deadline.
+
+In cases where 2 or more PRs are exactly or almost similar, the PR which was raised earlier will be accepted. In case of any conflicts, the decision taken by moderators will be final. All the contributors are requested to take the feedback constructively.
+
 >**Note**: 
 >* Only the PRs that follow our guidelines will be entertained, so make sure you read the guidelines before raising a PR.
 >* For any future modifications or bugs please raise the issue on the issue tab.
