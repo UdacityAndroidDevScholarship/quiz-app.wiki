@@ -1,7 +1,9 @@
+<br/><br/><img src="https://drive.google.com/uc?export=download&id=1bS3btew_45yh5IspuyjtpimxaMXL5W9n"><br/>
+
 # Splash Screen
 <img src="https://drive.google.com/uc?export=download&id=1sPQTcrPG_34JwGMRpt40xCaC78rKVXBe" width="360" height="640"><br/>
 
-A splash screen is a graphical control element consisting of a window containing an image, a logo, and the current version of the software. A splash screen usually appears while a game or program is launching.<!--img src="https://drive.google.com/uc?export=download&id=1FTHxWbfM8PSuI_B1Hpjd8-KhuCAdPKgQ" width="360" height="640"-->  
+A splash screen is a graphical control element consisting of a window containing an image, a logo, and the current version of the software. A splash screen usually appears while a game or program is launching.<!-- img src="https://drive.google.com/uc?export=download&id=1FTHxWbfM8PSuI_B1Hpjd8-KhuCAdPKgQ" width="360" height="640"-->  
 
 # Log-in Screen
 <img src="https://drive.google.com/uc?export=download&id=1jJnPzoQiGoMWj4ekLshf7HhjGIL4BiZ8" width="360" height="640"><br/>
