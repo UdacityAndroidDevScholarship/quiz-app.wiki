@@ -19,7 +19,8 @@ This is the activity where we're getting important details of the user. The UI m
 <img src="https://drive.google.com/uc?export=download&id=19lqrIauvl5Snc-nqX-zXQkrEcx6gNblf" width="360" height="640"><img src="https://drive.google.com/uc?export=download&id=1A5b6It50MDuGhbKPyxYQ7-IMmv2qVGQH">
 
 # Home Screen List Filter(Drop Down)
-<img src="https://drive.google.com/uc?export=download&id=19IdSlHxbKdRHu4Eathnc46Yx7Pu-Pq6i" width="360" height="640">
+<img src="https://drive.google.com/uc?export=download&id=19IdSlHxbKdRHu4Eathnc46Yx7Pu-Pq6i" width="360" height="640"><br/>
+When the filter button pressed it open a dropdown menu **slide-in** from the top of the screen, after then when an option is selected the menu **slide-up** from the screen and after that the list will be filtered.
 
 # Navigation Drawer
 <img src="https://drive.google.com/uc?export=download&id=1X949mhC_OhhEJYSZ_erpAFQtJpujO3YQ" width="360" height="640">
