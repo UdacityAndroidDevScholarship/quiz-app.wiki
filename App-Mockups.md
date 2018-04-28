@@ -23,7 +23,7 @@ This is the activity where we're getting important details of the user. The UI m
 When the filter button pressed it open a dropdown menu **slide-in** from the top of the screen, after then when an option is selected the menu **slide-up** from the screen and after that the list will be filtered.
 
 # Navigation Drawer
-<img src="https://drive.google.com/uc?export=download&id=1X949mhC_OhhEJYSZ_erpAFQtJpujO3YQ" width="360" height="640">
+<img src="https://drive.google.com/uc?export=download&id=1ppmtD-JEfG3IjLTFQ-oJZlvBKmDQxLym" width="360" height="640">
 
 # Notifications Activity
 <img src="https://drive.google.com/uc?export=download&id=1TD58kBHT6Gnr3uxaRjWLIyuRkuit3BFL" width="360" height="640">   <!--img src="https://drive.google.com/uc?export=download&id=1u-niKTVwKBcREF6tls6he2zb-PhaV4jS" width="360" height="640"><br/-->
