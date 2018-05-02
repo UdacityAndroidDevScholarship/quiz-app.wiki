@@ -1,4 +1,4 @@
-# QuizApp Prototype
+# App Walkthrough
 <img src="https://drive.google.com/uc?export=download&id=1O49IVdqbb48axxfTWRIxkqDO0wTcS8eY"><br/>
 
 [Link to Quiz App Prototype](https://invis.io/BPHUT69YG6A#/294684583_Home_Screen_Dark_Theme_Final)
