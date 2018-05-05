@@ -31,6 +31,16 @@ When the filter button pressed it open a dropdown menu **slide-in** from the top
 # Navigation Drawer
 <img src="https://drive.google.com/uc?export=download&id=1ppmtD-JEfG3IjLTFQ-oJZlvBKmDQxLym" width="360" height="640">
 
+# Quiz Details Activity
+<img src="https://drive.google.com/uc?export=download&id=1U_WwqIaViw6EeoXzQSABidCPY_Fz1aVt" width="360" height="640"><br/>
+
+This activity shows the quiz details and in which there is a **FAB** which when clicks Quiz plays, also in toolbar there is a button(help).
+
+# Quiz Discussion Activity
+<img src="https://drive.google.com/uc?export=download&id=1si9wQ8kdhqRTMre7n_K7zICAVhybdGuJ" width="360" height="640"><br/>
+
+This is the discussion/ help activity of a particular Quiz in which the users can directly chat with the Quiz Moderator.
+
 # Notifications Activity
 <img src="https://drive.google.com/uc?export=download&id=1TD58kBHT6Gnr3uxaRjWLIyuRkuit3BFL" width="360" height="640">   <!--img src="https://drive.google.com/uc?export=download&id=1u-niKTVwKBcREF6tls6he2zb-PhaV4jS" width="360" height="640"><br/-->
 <img src="https://drive.google.com/uc?export=download&id=1bGKHnTN4-dpmAOoa-ogL9AeCagvvzjU2" width="360" height="640">   <!--img src="https://drive.google.com/uc?export=download&id=1YwyFUah3gyEXwSaJshQLU7CRB84Q4BzR" width="360" height="640"><br/-->
@@ -38,11 +48,6 @@ When the filter button pressed it open a dropdown menu **slide-in** from the top
 
 # Notification Detail Activity
 <img src="https://drive.google.com/uc?export=download&id=1H9_Q0ntGJC1o-5zoHuXXasLDDOv5-x2k" width="360" height="640">
-
-# Quiz Discussion Activity
-<img src="https://drive.google.com/uc?export=download&id=1si9wQ8kdhqRTMre7n_K7zICAVhybdGuJ" width="360" height="640"><br/>
-
-This is the discussion/ help activity of a particular Quiz in which the users can directly chat with the Quiz Moderator.
 
 # See User Profile Activity
 <img src="https://drive.google.com/uc?export=download&id=1IZCwaZvWIth6WoMenE77P9u8MpEmY1iu" width="360" height="640">
