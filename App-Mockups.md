@@ -39,5 +39,10 @@ When the filter button pressed it open a dropdown menu **slide-in** from the top
 # Notification Detail Activity
 <img src="https://drive.google.com/uc?export=download&id=1H9_Q0ntGJC1o-5zoHuXXasLDDOv5-x2k" width="360" height="640">
 
+# Quiz Discussion Activity
+<img src="https://drive.google.com/uc?export=download&id=1si9wQ8kdhqRTMre7n_K7zICAVhybdGuJ" width="360" height="640"><br/>
+
+This is the discussion/ help activity of a particular Quiz in which the users can directly chat with the Quiz Moderator.
+
 # See User Profile Activity
 <img src="https://drive.google.com/uc?export=download&id=1IZCwaZvWIth6WoMenE77P9u8MpEmY1iu" width="360" height="640">
