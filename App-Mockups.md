@@ -53,6 +53,7 @@ This is the discussion/ help activity of a particular Quiz in which the users ca
 <img src="https://drive.google.com/uc?export=download&id=1IZCwaZvWIth6WoMenE77P9u8MpEmY1iu" width="360" height="640">
 
 # Settings Activity
-<img src="https://drive.google.com/uc?export=download&id=1nyWQm7-qgbxYi83SsY7r0E1oXobNe0Xo" width="360" height="640"><br/>
+<img src="https://drive.google.com/uc?export=download&id=1nyWQm7-qgbxYi83SsY7r0E1oXobNe0Xo" width="360" height="640"><img src="https://drive.google.com/uc?export=download&id=1FNadtWKRpAuZuGHiysSkToxnt0_fimq3">
+
 
 For Now, the settings activity contains 3 items, a **SwitchPreference**, a **ListPreference**, and a **DialogPreference** as shown in above image.
