@@ -21,6 +21,11 @@ The Login Screen must contain a Google Sign in Button, Logo & a title.
 
 This is the activity where we're getting important details of the user. The UI must contains 2 EditTexts - one for **Full Name** and one for **Slack Handle**, 1 TextView for displaying **e-mail**, 1 spinner for choosing **scholarship track** and one **choose** image icon.
 
+# Avatar Chooser Dialog
+<img src="https://drive.google.com/uc?export=download&id=174IeLHVybwS7LY281feCcJg7CAaNDrac" width="360" height="640"><br/>
+
+This is the dialog chooser contains these 12 avatars and opens when click on the **Change Profile Picture** on the get details Screen.
+
 # Home Screen
 <img src="https://drive.google.com/uc?export=download&id=19lqrIauvl5Snc-nqX-zXQkrEcx6gNblf" width="360" height="640"><img src="https://drive.google.com/uc?export=download&id=1A5b6It50MDuGhbKPyxYQ7-IMmv2qVGQH">
 
@@ -45,9 +50,6 @@ This is the discussion/ help activity of a particular Quiz in which the users ca
 <img src="https://drive.google.com/uc?export=download&id=1TD58kBHT6Gnr3uxaRjWLIyuRkuit3BFL" width="360" height="640">   <!--img src="https://drive.google.com/uc?export=download&id=1u-niKTVwKBcREF6tls6he2zb-PhaV4jS" width="360" height="640"><br/-->
 <img src="https://drive.google.com/uc?export=download&id=1bGKHnTN4-dpmAOoa-ogL9AeCagvvzjU2" width="360" height="640">   <!--img src="https://drive.google.com/uc?export=download&id=1YwyFUah3gyEXwSaJshQLU7CRB84Q4BzR" width="360" height="640"><br/-->
 <img src="https://drive.google.com/uc?export=download&id=1gUbM4xlqUS6df5AJc1bOKkxRDFWWV9Zr" width="360" height="640">   <!--img src="https://drive.google.com/uc?export=download&id=1_XSDxBJXXkfKFEgW3CUJUNKdpanqzBN_" width="360" height="640"><br/-->
-
-# Notification Detail Activity
-<img src="https://drive.google.com/uc?export=download&id=1H9_Q0ntGJC1o-5zoHuXXasLDDOv5-x2k" width="360" height="640">
 
 # See User Profile Activity
 <img src="https://drive.google.com/uc?export=download&id=1IZCwaZvWIth6WoMenE77P9u8MpEmY1iu" width="360" height="640">
