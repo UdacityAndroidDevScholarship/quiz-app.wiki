@@ -33,6 +33,18 @@ This is the dialog chooser contains these 12 avatars and opens when click on the
 <img src="https://drive.google.com/uc?export=download&id=19IdSlHxbKdRHu4Eathnc46Yx7Pu-Pq6i" width="360" height="640"><br/>
 When the filter button pressed it open a dropdown menu **slide-in** from the top of the screen, after then when an option is selected the menu **slide-up** from the screen and after that the list will be filtered.
 
+# Bookmark Filter When No Quizzes Bookmarked
+<img src="https://drive.google.com/uc?export=download&id=1KLMXl1H3AGV7nvXDjXhdQ0SanOT48Q1b" width="360" height="640"><br/>
+When the **Bookmark** filter is selected on Home Screen and no Quizzes are bookmarked, then it shows something like this.
+
+# Unattempted Filter When No Quizzes Are Left
+<img src="https://drive.google.com/uc?export=download&id=1x4jvpJR2aFDWjcXL6goXhW-zgaaLREou" width="360" height="640"><br/>
+When the **Unattempted** filter is selected on Home Screen and no items are present i.e. it means all Quizzes are attempted, then it shows something like this.
+
+# Attempted Filter When No Quizzes Are attempted
+<img src="https://drive.google.com/uc?export=download&id=10tK8-Vk7mNyIolbCAsYs0rZHRhFzdkLU" width="360" height="640"><br/>
+When the **Attempted** filter is selected on Home Screen and no items are present i.e. it means no Quiz is attempted yet, then it shows something like this.
+
 # Navigation Drawer
 <img src="https://drive.google.com/uc?export=download&id=1ppmtD-JEfG3IjLTFQ-oJZlvBKmDQxLym" width="360" height="640">
 
