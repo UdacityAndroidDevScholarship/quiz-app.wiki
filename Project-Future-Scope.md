@@ -11,3 +11,16 @@ Rest assured, there is still scope for future work and improvement albeit only f
 * Vansh: To be updated soon
 * Sagar: sagar.srao@yahoo.com
 * Thayu: thayumaanavan@hotmail.com
+
+Here are some of the things we planned couldn't complete on time:
+- Create Quiz with local persistence (SQLite database)
+- Add Resource from the device (Share page from local device browser will list quiz app as one of the options).
+- Responsive UI with landscape mode support
+- Correct erroneous messages to the user (Right now almost all the ERROR messages are generic)
+- Attempt quiz in offline mode (With SQLite)
+- Using Leak canary to analyze memory leaks
+- Dagger2 for dependency injection and Mockito for mocking and testing
+- Unit and Instrumentation tests
+- Save entire user response in remote firebase database, so users can review any quiz any time
+
+If you feel there is any other scope for improvement please do contact us via above mentioned email addresses
