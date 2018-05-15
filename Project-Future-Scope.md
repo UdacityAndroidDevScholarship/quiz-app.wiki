@@ -8,7 +8,7 @@ Rest assured, there is still scope for future work and improvement albeit only f
 * Vishal: codervishalsehgal@gmail.com
 * Aditi: soniaditi380@gmail.com
 * Kaushal: kaushal.devil009@gmail.com
-* Vansh: To be updated soon
+* Vansh: vanshbadkul@gmail.com
 * Sagar: sagar.srao@yahoo.com
 * Thayu: thayumaanavan@hotmail.com
 
