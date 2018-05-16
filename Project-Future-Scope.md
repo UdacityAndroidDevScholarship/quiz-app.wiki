@@ -12,7 +12,7 @@ Rest assured, there is still scope for future work and improvement albeit only f
 * Sagar: sagar.srao@yahoo.com
 * Thayu: thayumaanavan@hotmail.com
 
-Here are some of the things we planned couldn't complete on time:
+Here are some of the things we planned but couldn't complete on time:
 - Create Quiz with local persistence (SQLite database)
 - Add Resource from the device (Share page from local device browser will list quiz app as one of the options).
 - Responsive UI with landscape mode support
